@@ -1,0 +1,20 @@
+{
+  "name": "noflash_attention",
+  "package": "noflash-attention",
+  "version": "1.0.0",
+  "title": "مكتبة noflash_attention للغة APL",
+  "description": "مكتبة noflash_attention للغة APL. كلمات عربية للغة APL تلف حزمة noflash_attention.",
+  "entry": "noflash_attention_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "noflash-attention"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "noflash_attention"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-noflash_attention"
+}
